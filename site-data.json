@@ -1,0 +1,28 @@
+{
+  "settings": {
+    "heroTitle": "مركز حلم الوزن والرشاقة",
+    "heroSubtitle": "وجهتكم الأولى في تبوك للمكملات العالمية وعلاجات السمنة والنحافة.",
+    "heroBannerText": "خصومات حصرية لعملاء المركز - تصفح المنتجات الآن",
+    "lastUpdated": 1739225000000,
+    "isAiAssistantEnabled": true
+  },
+  "products": [
+    { "id": "berva_tea_v2", "name": "شاي البيرفا", "description": "شاي ديتوكس متميز لتنقية الجسم ودعم الرشاقة.", "imageUrl": "https://image2url.com/r2/default/images/1768851500219-360c815f-d7ba-4122-8860-86102f2906df.jpg", "price": 200, "category": "slimming", "stock": 40 },
+    { "id": "shred_applied_fruit", "name": "ذا شريد (The SHRED)", "flavor": "فواكه", "description": "تركيبة متطورة لدعم حرق الدهون وتحسين الأداء بنكهة الفواكه.", "imageUrl": "https://image2url.com/r2/default/images/1768856390861-d377d07f-9bda-4cba-b06f-1305f4b0cc47.jpg", "price": 180, "category": "slimming", "stock": 25 },
+    { "id": "on_multi_men_v2", "name": "مالتي فيتامين للرجال (ON)", "description": "أوبتي مين من شركة أوبتيموم نيوتريشن، الفيتامينات الأساسية لصحة الرجل.", "imageUrl": "https://image2url.com/r2/default/images/1768902930992-d603fec9-7db5-4824-a421-dcf0aff67b38.jpg", "price": 199, "category": "vitamins", "stock": 25 },
+    { "id": "abe_j_blue", "variantGroupId": "abe_j", "flavor": "توت أزرق", "name": "عصير اي بي اي (ABE)", "description": "انتعاش التوت الأزرق في عصير طاقة جاهز.", "imageUrl": "https://image2url.com/r2/default/images/1768997692640-c0354225-10c1-4b8d-be05-e35c7735acd2.jpeg", "price": 15, "category": "energy", "stock": 40 }
+  ],
+  "blogPosts": [
+    {
+      "id": "1",
+      "title": "دليلك لاختيار المكمل المناسب في حلم الوزن",
+      "content": "نقدم لك أفضل المكملات العالمية المختارة بعناية لتناسب أهدافك الصحية والبدنية سواء كنت تبحث عن بناء العضلات أو خسارة الوزن.",
+      "date": "2024-05-20",
+      "imageUrl": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?q=80&w=2070&auto=format&fit=crop",
+      "author": "إدارة المركز"
+    }
+  ],
+  "discountCodes": [
+    { "id": "d1", "code": "HULUM2025", "type": "percentage", "value": 10, "isActive": true }
+  ]
+}
